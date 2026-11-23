@@ -16,8 +16,6 @@ local terminal = "kitty"
 
 --$menu = wofi --show drun
 local menu = "rofi -show combi 'run,window'"
---$browser = google-chrome-unstable
-local browser = "firefox"
 
 --############################
 --## ENVIRONMENT VARIABLES ###
@@ -218,6 +216,7 @@ hl.bind(mod .. " + " .. "Q", hl.dsp.window.close())
 hl.bind(mod .. " + " .. "M", hl.dsp.exit())
 
 hl.bind(mod .. " + " .. "C", hl.dsp.exec_cmd("firefox"))
+hl.bind(mod .. " + " .. "SHIFT + C", hl.dsp.exec_cmd("google-chrome-unstable"))
 hl.bind(mod .. " + " .. "R", hl.dsp.window.float())
 hl.bind(mod .. " + " .. "W", hl.dsp.group.toggle())
 hl.bind("CONTROL + K", hl.dsp.exec_cmd("reset-term"))
